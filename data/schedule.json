@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "checkedAt": "2026-12-07T12:56:15+09:00",
+  "checkedAt": "2026-12-07T23:50:21+09:00",
   "branches": {
     "MEMORY": {
       "themes": {
@@ -1025,7 +1025,7 @@
           {
             "time": "20:20",
             "num": "2155",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1140,7 +1140,7 @@
           {
             "time": "10:00",
             "num": "1765",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1196,7 +1196,7 @@
           {
             "time": "09:55",
             "num": "1704",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1244,7 +1244,7 @@
           {
             "time": "20:35",
             "num": "1713",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1282,7 +1282,7 @@
           {
             "time": "12:50",
             "num": "1543",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1312,7 +1312,7 @@
           {
             "time": "20:20",
             "num": "1547",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1374,7 +1374,7 @@
           {
             "time": "22:00",
             "num": "1501",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           }
         ]
