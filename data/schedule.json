@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "checkedAt": "2026-12-20T13:57:30+09:00",
+  "checkedAt": "2026-12-20T19:40:26+09:00",
   "branches": {
     "MEMORY": {
       "themes": {
@@ -859,7 +859,7 @@
           {
             "time": "09:30",
             "num": "2079",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -919,7 +919,7 @@
           {
             "time": "22:45",
             "num": "2089",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           }
         ]
@@ -963,7 +963,7 @@
           {
             "time": "17:30",
             "num": "3496",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -983,7 +983,7 @@
           {
             "time": "09:50",
             "num": "2137",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1045,7 +1045,7 @@
           {
             "time": "11:00",
             "num": "1941",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1117,7 +1117,7 @@
           {
             "time": "22:00",
             "num": "1953",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           }
         ]
@@ -1188,7 +1188,7 @@
           {
             "time": "22:00",
             "num": "1772",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           }
         ],
@@ -1238,7 +1238,7 @@
           {
             "time": "19:15",
             "num": "1701",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1250,7 +1250,7 @@
           {
             "time": "21:55",
             "num": "1703",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           }
         ]
@@ -1374,7 +1374,7 @@
           {
             "time": "22:00",
             "num": "1493",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           }
         ]
