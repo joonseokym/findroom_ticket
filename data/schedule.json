@@ -1,6 +1,6 @@
 {
   "date": "2027-01-03",
-  "checkedAt": "2026-12-28T12:18:45+09:00",
+  "checkedAt": "2026-12-28T20:56:20+09:00",
   "branches": {
     "MEMORY": {
       "themes": {
@@ -560,13 +560,13 @@
           {
             "time": "20:50",
             "num": "2266",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           },
           {
             "time": "21:50",
             "num": "2301",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           }
         ],
@@ -664,7 +664,7 @@
           {
             "time": "21:25",
             "num": "2372",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           },
           {
@@ -756,7 +756,7 @@
           {
             "time": "20:25",
             "num": "2477",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           },
           {
@@ -851,7 +851,7 @@
           {
             "time": "22:40",
             "num": "1981",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           }
         ],
@@ -895,7 +895,7 @@
           {
             "time": "17:30",
             "num": "2096",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -995,7 +995,7 @@
           {
             "time": "12:45",
             "num": "2149",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1045,7 +1045,7 @@
           {
             "time": "11:00",
             "num": "1955",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           },
           {
@@ -1069,13 +1069,13 @@
           {
             "time": "14:40",
             "num": "1959",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
             "time": "15:35",
             "num": "1960",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1140,7 +1140,7 @@
           {
             "time": "10:00",
             "num": "1765",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1158,7 +1158,7 @@
           {
             "time": "14:30",
             "num": "1749",
-            "enable": "N",
+            "enable": "Y",
             "sale_txt": ""
           },
           {
@@ -1202,7 +1202,7 @@
           {
             "time": "11:15",
             "num": "1705",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1232,7 +1232,7 @@
           {
             "time": "17:55",
             "num": "1711",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1288,7 +1288,7 @@
           {
             "time": "14:20",
             "num": "1544",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1326,7 +1326,7 @@
           {
             "time": "10:00",
             "num": "1494",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
@@ -1362,7 +1362,7 @@
           {
             "time": "19:00",
             "num": "1500",
-            "enable": "Y",
+            "enable": "N",
             "sale_txt": ""
           },
           {
